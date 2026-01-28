@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_wish_list.user" name="x_wish_list.user">26293cd0ff3232101ea1ffffffffffcb</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-28 08:42:03</sys_created_on>
+        <sys_id>62293cd0ff3232101ea1ffffffffffd0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>26293cd0ff3232101ea1ffffffffffcb</sys_name>
+        <sys_package display_value="Wish List" source="x_wish_list">a6293cd0ff3232101ea1ffffffffffb2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Wish List">a6293cd0ff3232101ea1ffffffffffb2</sys_scope>
+        <sys_update_name>sys_embedded_help_role_62293cd0ff3232101ea1ffffffffffd0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-28 08:42:03</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
